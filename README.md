@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare Stream](https://cloudflare.com)**  
-
-  Serverless on-demand and live video streaming platform combining encoding, storage, a customizable player, and global Anycast CDN delivery.
-
-
-
-- **[Mux](https://mux.com)**  
-
-  Developer-first video infrastructure API offering instant just-in-time encoding, live streaming, AI video workflows, and real-time QoE analytics (Mux Data).
-
-
-
-- **[Vimeo Enterprise](https://vimeo.com)**  
-
-  All-in-one cloud video hosting, live event broadcasting, interactive video tools, and enterprise security/compliance suite.
-
-
-
-- **[Wistia](https://wistia.com)**  
-
-  B2B video marketing and hosting platform featuring customizable brand players, lead-generation gates, heatmaps, and CRM analytics.
-
-
-
-- **[Brightcove](https://brightcove.com)**  
-
-  Enterprise cloud video platform engineered for broadcasters, OTT media networks, server-side ad insertion (SSAI), and multi-DRM delivery.
-
-
-
-- **[Bunny Stream](https://bunny.net)**  
-
-  High-performance, cost-effective video delivery pipeline integrating automated transcoding, replicated edge storage, and global CDN distribution.
-
-
-
-- **[api.video](https://api.video)**  
-
-  End-to-end video-as-a-service API for rapid video upload, adaptive bitrate encoding, live streaming, and developer SDK integration.
-
-
-
-- **[Livepeer Studio](https://livepeer.studio)**  
-
-  Decentralized video infrastructure network providing cost-efficient live transcoding and AI video processing APIs.
-
-
-
-- **[Wowza Video](https://wowza.com)**  
-
-  Integrated live and on-demand cloud streaming platform built for ultra-low-latency broadcasting, adaptive bitrate delivery, and enterprise workflows.
-
-
-
-- **[Kaltura Cloud](https://kaltura.com)**  
-
-  Cloud video experience platform powering virtual events, enterprise video portals, and educational LMS media ecosystems.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Cloudflare Stream](https://cloudflare.com)** | Serverless on-demand and live video streaming platform combining encoding, storage, a customizable player, and global Anycast CDN delivery. | $5/mo (per 1,000 min stored) + ~$1 per 1,000 min delivered | No standalone free plan; 100 min stored & 10,000 min delivered/mo included on Cloudflare Pro ($20/mo) or Business ($200/mo) plans | ~$120B–$138B market cap (~$2.7B+ TTM revenue) |
+| **[Vimeo Enterprise](https://vimeo.com)** | All-in-one cloud video hosting, live event broadcasting, interactive video tools, and enterprise security/compliance suite. | $400/mo billed annually (Studio tier; Enterprise is custom-quoted above Studio) | Free forever plan limited to 3 GB managed/private storage (unlimited public videos); 7–14 day free trial on self-serve plans | $1.38B acquisition valuation (~$415M–$420M annual revenue) |
+| **[Mux](https://mux.com)** | Developer-first video infrastructure API offering instant just-in-time encoding, live streaming, AI video workflows, and real-time QoE analytics (Mux Data). | $20/mo (Launch plan, includes $100 usage credits; $0.0024/min storage, ~$0.0008/min delivery) | Free forever plan: up to 10 on-demand video assets stored, 100,000 delivery minutes/mo, 100,000 Mux Robots units/mo (VOD only) | $1B valuation (~$45M+ est. annual revenue) |
+| **[Brightcove](https://brightcove.com)** | Enterprise cloud video platform engineered for broadcasters, OTT media networks, server-side ad insertion (SSAI), and multi-DRM delivery. | ~$78,000/year average starting enterprise contract | No self-serve free tier or free trial; requires sales-led custom Proof-of-Concept (PoC) | ~$233M acquisition valuation (~$190M–$200M+ TTM revenue) |
+| **[Kaltura Cloud](https://kaltura.com)** | Cloud video experience platform powering virtual events, enterprise video portals, and educational LMS media ecosystems. | $19/mo entry cloud config ($150/mo for Kaltura Webinars Business) | $1 limited trial account or 30-day trial with $100 credits (Webinars trial capped at 100 registrants, 1–2 sessions) | ~$175M–$180M enterprise value (~$185M+ LTM revenue) |
+| **[Wistia](https://wistia.com)** | B2B video marketing and hosting platform featuring customizable brand players, lead-generation gates, heatmaps, and CRM analytics. | $79/mo (Business tier) | Free forever plan: 1 user, 25 GB storage, 200 GB bandwidth, 3,000 one-time AI credits, mandatory Wistia branding | ~$100M–$200M+ est. valuation (~$67M est. ARR) |
+| **[Livepeer Studio](https://livepeer.studio)** | Decentralized video infrastructure network providing cost-efficient live transcoding and AI video processing APIs. | ~$0.0055/min transcoding + ~$0.0005/min delivery ($100/mo minimum for active production accounts) | Free forever sandbox: 1,000 free transcoding minutes/mo | ~$50M–$60M LPT market cap (~$500K–$700K+ annualized on-chain protocol fees) |
+| **[Wowza Video](https://wowza.com)** | Integrated live and on-demand cloud streaming platform built for ultra-low-latency broadcasting, adaptive bitrate delivery, and enterprise workflows. | $99 entry cloud plan ($195/mo for Wowza Streaming Engine Basic) | 30-day free trial: capped at 5 hours of stream processing and 10 concurrent viewers | ~$25M–$35M est. annual revenue (private, Summit Partners-backed) |
+| **[api.video](https://api.video)** | End-to-end video-as-a-service API for rapid video upload, adaptive bitrate encoding, live streaming, and developer SDK integration. | $0.004/min storage + $0.002/min delivery (pay-as-you-go; free encoding) | Free sandbox: videos capped at 30 seconds max duration, watermarked, and deleted after 24 hours | ~$25M–$30M est. valuation (~$3M–$5M est. ARR) |
+| **[Bunny Stream](https://bunny.net)** | High-performance, cost-effective video delivery pipeline integrating automated transcoding, replicated edge storage, and global CDN distribution. | $1/mo minimum ($0.01/GB storage, $0.005–$0.01/GB delivery, free standard encoding) | 14-day free trial (no credit card required; no permanent free tier) | Private (~$6M Series A, 100,000+ customers; valuation undisclosed) |
 
 
 
