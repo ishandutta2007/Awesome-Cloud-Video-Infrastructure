@@ -5,7 +5,7 @@
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Video-Infrastructure/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Video-Infrastructure?style=flat-square&color=yellow" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Cloud-Video-Infrastructure/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Video-Infrastructure?style=flat-square&color=yellow" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Cloud-Video-Infrastructure/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -58,84 +58,84 @@ The global cloud video infrastructure and streaming platform market is estimated
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending) for self-hosted streaming servers, distributed video transcoding, WebRTC SFUs, and video CMS platforms:
+Sorted by GitHub_Stars (descending) for self-hosted streaming servers, distributed video transcoding, WebRTC SFUs, and video CMS platforms:
 
-- **[OBS Studio](https://github.com/obsproject/obs-studio)** [![GitHub stars](https://img.shields.io/github/stars/obsproject/obs-studio?style=social&color=white)](https://github.com/obsproject/obs-studio/stargazers)  
+- **[OBS Studio](https://github.com/obsproject/obs-studio)** [![GitHub_Stars](https://img.shields.io/github/stars/obsproject/obs-studio?style=social&color=white)](https://github.com/obsproject/obs-studio/stargazers)  
   Open-source live video production, scene compositing, and RTMP/SRT/WHIP broadcasting software.
 
-- **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** [![GitHub stars](https://img.shields.io/github/stars/FFmpeg/FFmpeg?style=social&color=white)](https://github.com/FFmpeg/FFmpeg/stargazers)  
+- **[FFmpeg](https://github.com/FFmpeg/FFmpeg)** [![GitHub_Stars](https://img.shields.io/github/stars/FFmpeg/FFmpeg?style=social&color=white)](https://github.com/FFmpeg/FFmpeg/stargazers)  
   The foundational cross-platform multimedia framework for decoding, encoding, transcoding, muxing, filtering, and streaming virtually every video format.
 
-- **[Whisper.cpp](https://github.com/ggml-org/whisper.cpp)** [![GitHub stars](https://img.shields.io/github/stars/ggml-org/whisper.cpp?style=social&color=white)](https://github.com/ggml-org/whisper.cpp/stargazers)  
+- **[Whisper.cpp](https://github.com/ggml-org/whisper.cpp)** [![GitHub_Stars](https://img.shields.io/github/stars/ggml-org/whisper.cpp?style=social&color=white)](https://github.com/ggml-org/whisper.cpp/stargazers)  
   High-performance C/C++ port of OpenAI's Whisper for automated open-source speech-to-text captioning and WebVTT subtitle generation.
 
-- **[Video.js](https://github.com/videojs/video.js)** [![GitHub stars](https://img.shields.io/github/stars/videojs/video.js?style=social&color=white)](https://github.com/videojs/video.js/stargazers)  
+- **[Video.js](https://github.com/videojs/video.js)** [![GitHub_Stars](https://img.shields.io/github/stars/videojs/video.js?style=social&color=white)](https://github.com/videojs/video.js/stargazers)  
   Industry-standard open-source HTML5 web video player supporting HLS, DASH, and extensible plugin ecosystems.
 
-- **[SRS (Simple Realtime Server)](https://github.com/ossrs/srs)** [![GitHub stars](https://img.shields.io/github/stars/ossrs/srs?style=social&color=white)](https://github.com/ossrs/srs/stargazers)  
+- **[SRS (Simple Realtime Server)](https://github.com/ossrs/srs)** [![GitHub_Stars](https://img.shields.io/github/stars/ossrs/srs?style=social&color=white)](https://github.com/ossrs/srs/stargazers)  
   High-efficiency, single-binary real-time video server supporting RTMP, WebRTC, HLS, HTTP-FLV, SRT, and GB28181 for low-latency live streaming.
 
-- **[LiveKit](https://github.com/livekit/livekit)** [![GitHub stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
+- **[LiveKit](https://github.com/livekit/livekit)** [![GitHub_Stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
   Open-source, end-to-end WebRTC SFU (Selective Forwarding Unit) stack engineered for real-time interactive video, live streaming, and multimodal AI agents.
 
-- **[MediaMTX](https://github.com/bluenviron/mediamtx)** [![GitHub stars](https://img.shields.io/github/stars/bluenviron/mediamtx?style=social&color=white)](https://github.com/bluenviron/mediamtx/stargazers)  
+- **[MediaMTX](https://github.com/bluenviron/mediamtx)** [![GitHub_Stars](https://img.shields.io/github/stars/bluenviron/mediamtx?style=social&color=white)](https://github.com/bluenviron/mediamtx/stargazers)  
   Zero-dependency, ready-to-use real-time media server and proxy capable of publishing, reading, proxying, recording, and converting RTSP, WebRTC, HLS, SRT, and RTMP streams.
 
-- **[ZLMediaKit](https://github.com/ZLMediaKit/ZLMediaKit)** [![GitHub stars](https://img.shields.io/github/stars/ZLMediaKit/ZLMediaKit?style=social&color=white)](https://github.com/ZLMediaKit/ZLMediaKit/stargazers)  
+- **[ZLMediaKit](https://github.com/ZLMediaKit/ZLMediaKit)** [![GitHub_Stars](https://img.shields.io/github/stars/ZLMediaKit/ZLMediaKit?style=social&color=white)](https://github.com/ZLMediaKit/ZLMediaKit/stargazers)  
   High-performance operational C++11 media server framework supporting RTSP, RTMP, HLS, HTTP-FLV, WebSocket-FLV, and WebRTC.
 
-- **[hls.js](https://github.com/video-dev/hls.js)** [![GitHub stars](https://img.shields.io/github/stars/video-dev/hls.js?style=social&color=white)](https://github.com/video-dev/hls.js/stargazers)  
+- **[hls.js](https://github.com/video-dev/hls.js)** [![GitHub_Stars](https://img.shields.io/github/stars/video-dev/hls.js?style=social&color=white)](https://github.com/video-dev/hls.js/stargazers)  
   JavaScript Media Source Extensions (MSE) adaptive streaming engine for playing HLS streams in modern browsers.
 
-- **[PeerTube](https://github.com/Chocobozzz/PeerTube)** [![GitHub stars](https://img.shields.io/github/stars/Chocobozzz/PeerTube?style=social&color=white)](https://github.com/Chocobozzz/PeerTube/stargazers)  
+- **[PeerTube](https://github.com/Chocobozzz/PeerTube)** [![GitHub_Stars](https://img.shields.io/github/stars/Chocobozzz/PeerTube?style=social&color=white)](https://github.com/Chocobozzz/PeerTube/stargazers)  
   Federated, ActivityPub-powered video hosting and streaming platform utilizing WebTorrent P2P delivery to reduce single-server bandwidth load.
 
-- **[Nginx RTMP Module](https://github.com/arut/nginx-rtmp-module)** [![GitHub stars](https://img.shields.io/github/stars/arut/nginx-rtmp-module?style=social&color=white)](https://github.com/arut/nginx-rtmp-module/stargazers)  
+- **[Nginx RTMP Module](https://github.com/arut/nginx-rtmp-module)** [![GitHub_Stars](https://img.shields.io/github/stars/arut/nginx-rtmp-module?style=social&color=white)](https://github.com/arut/nginx-rtmp-module/stargazers)  
   Battle-tested Nginx media streaming module supporting RTMP live ingestion, on-the-fly HLS/MPEG-DASH segmentation, and stream relaying.
 
-- **[Owncast](https://github.com/owncast/owncast)** [![GitHub stars](https://img.shields.io/github/stars/owncast/owncast?style=social&color=white)](https://github.com/owncast/owncast/stargazers)  
+- **[Owncast](https://github.com/owncast/owncast)** [![GitHub_Stars](https://img.shields.io/github/stars/owncast/owncast?style=social&color=white)](https://github.com/owncast/owncast/stargazers)  
   Self-hosted, single-binary live video streaming and chat server providing a decentralized, open-source alternative to Twitch and cloud live platforms.
 
-- **[Janus WebRTC Server](https://github.com/meetecho/janus-gateway)** [![GitHub stars](https://img.shields.io/github/stars/meetecho/janus-gateway?style=social&color=white)](https://github.com/meetecho/janus-gateway/stargazers)  
+- **[Janus WebRTC Server](https://github.com/meetecho/janus-gateway)** [![GitHub_Stars](https://img.shields.io/github/stars/meetecho/janus-gateway?style=social&color=white)](https://github.com/meetecho/janus-gateway/stargazers)  
   Modular, general-purpose open-source WebRTC server written in C for real-time media routing, streaming, and SIP/RTMP bridging.
 
-- **[Shaka Player](https://github.com/shaka-project/shaka-player)** [![GitHub stars](https://img.shields.io/github/stars/shaka-project/shaka-player?style=social&color=white)](https://github.com/shaka-project/shaka-player/stargazers)  
+- **[Shaka Player](https://github.com/shaka-project/shaka-player)** [![GitHub_Stars](https://img.shields.io/github/stars/shaka-project/shaka-player?style=social&color=white)](https://github.com/shaka-project/shaka-player/stargazers)  
   Google-backed open-source JavaScript library for adaptive media playback (DASH and HLS) with built-in EME DRM and offline storage support.
 
-- **[Mediasoup](https://github.com/versatica/mediasoup)** [![GitHub stars](https://img.shields.io/github/stars/versatica/mediasoup?style=social&color=white)](https://github.com/versatica/mediasoup/stargazers)  
+- **[Mediasoup](https://github.com/versatica/mediasoup)** [![GitHub_Stars](https://img.shields.io/github/stars/versatica/mediasoup?style=social&color=white)](https://github.com/versatica/mediasoup/stargazers)  
   Cutting-edge Node.js and C++ WebRTC SFU library designed for building high-scale, low-latency multi-party video applications.
 
-- **[Restreamer (datarhei)](https://github.com/datarhei/restreamer)** [![GitHub stars](https://img.shields.io/github/stars/datarhei/restreamer?style=social&color=white)](https://github.com/datarhei/restreamer/stargazers)  
+- **[Restreamer (datarhei)](https://github.com/datarhei/restreamer)** [![GitHub_Stars](https://img.shields.io/github/stars/datarhei/restreamer?style=social&color=white)](https://github.com/datarhei/restreamer/stargazers)  
   Complete self-hosted live video streaming server with a web UI for ingesting IP cameras/OBS streams and restreaming simultaneously to multiple platforms.
 
-- **[MediaCMS](https://github.com/mediacms-io/mediacms)** [![GitHub stars](https://img.shields.io/github/stars/mediacms-io/mediacms?style=social&color=white)](https://github.com/mediacms-io/mediacms/stargazers)  
+- **[MediaCMS](https://github.com/mediacms-io/mediacms)** [![GitHub_Stars](https://img.shields.io/github/stars/mediacms-io/mediacms?style=social&color=white)](https://github.com/mediacms-io/mediacms/stargazers)  
   Modern, full-featured open-source video and media CMS built with Django and React featuring automated FFmpeg transcoding and adaptive HLS playback.
 
-- **[Ant Media Server (Community Edition)](https://github.com/ant-media/Ant-Media-Server)** [![GitHub stars](https://img.shields.io/github/stars/ant-media/Ant-Media-Server?style=social&color=white)](https://github.com/ant-media/Ant-Media-Server/stargazers)  
+- **[Ant Media Server (Community Edition)](https://github.com/ant-media/Ant-Media-Server)** [![GitHub_Stars](https://img.shields.io/github/stars/ant-media/Ant-Media-Server?style=social&color=white)](https://github.com/ant-media/Ant-Media-Server/stargazers)  
   Scalable streaming engine supporting ultra-low-latency WebRTC, CMAF, HLS, and RTMP ingestion and playback.
 
-- **[GStreamer](https://github.com/GStreamer/gstreamer)** [![GitHub stars](https://img.shields.io/github/stars/GStreamer/gstreamer?style=social&color=white)](https://github.com/GStreamer/gstreamer/stargazers)  
+- **[GStreamer](https://github.com/GStreamer/gstreamer)** [![GitHub_Stars](https://img.shields.io/github/stars/GStreamer/gstreamer?style=social&color=white)](https://github.com/GStreamer/gstreamer/stargazers)  
   Graph-based, hardware-accelerated cloud video processing and real-time media pipeline framework.
 
-- **[GPAC](https://github.com/gpac/gpac)** [![GitHub stars](https://img.shields.io/github/stars/gpac/gpac?style=social&color=white)](https://github.com/gpac/gpac/stargazers)  
+- **[GPAC](https://github.com/gpac/gpac)** [![GitHub_Stars](https://img.shields.io/github/stars/gpac/gpac?style=social&color=white)](https://github.com/gpac/gpac/stargazers)  
   Advanced multimedia packaging framework for low-latency CMAF chunked streaming and MP4Box manipulation.
 
-- **[OvenMediaEngine](https://github.com/AirenSoft/OvenMediaEngine)** [![GitHub stars](https://img.shields.io/github/stars/AirenSoft/OvenMediaEngine?style=social&color=white)](https://github.com/AirenSoft/OvenMediaEngine/stargazers)  
+- **[OvenMediaEngine](https://github.com/AirenSoft/OvenMediaEngine)** [![GitHub_Stars](https://img.shields.io/github/stars/AirenSoft/OvenMediaEngine?style=social&color=white)](https://github.com/AirenSoft/OvenMediaEngine/stargazers)  
   Open-source streaming server built for sub-second latency broadcasting via WebRTC, LL-HLS, and SRT.
 
-- **[Jitsi Videobridge](https://github.com/jitsi/jitsi-videobridge)** [![GitHub stars](https://img.shields.io/github/stars/jitsi/jitsi-videobridge?style=social&color=white)](https://github.com/jitsi/jitsi-videobridge/stargazers)  
+- **[Jitsi Videobridge](https://github.com/jitsi/jitsi-videobridge)** [![GitHub_Stars](https://img.shields.io/github/stars/jitsi/jitsi-videobridge?style=social&color=white)](https://github.com/jitsi/jitsi-videobridge/stargazers)  
   WebRTC-compatible Selective Forwarding Unit (SFU) designed to run thousands of video streams from a single server.
 
-- **[Shaka Packager](https://github.com/shaka-project/shaka-packager)** [![GitHub stars](https://img.shields.io/github/stars/shaka-project/shaka-packager?style=social&color=white)](https://github.com/shaka-project/shaka-packager/stargazers)  
+- **[Shaka Packager](https://github.com/shaka-project/shaka-packager)** [![GitHub_Stars](https://img.shields.io/github/stars/shaka-project/shaka-packager?style=social&color=white)](https://github.com/shaka-project/shaka-packager/stargazers)  
   Google-backed open-source media packaging and encryption SDK for DASH and HLS supporting Widevine, PlayReady, and FairPlay DRM.
 
-- **[Bento4](https://github.com/axiomatic-systems/Bento4)** [![GitHub stars](https://img.shields.io/github/stars/axiomatic-systems/Bento4?style=social&color=white)](https://github.com/axiomatic-systems/Bento4/stargazers)  
+- **[Bento4](https://github.com/axiomatic-systems/Bento4)** [![GitHub_Stars](https://img.shields.io/github/stars/axiomatic-systems/Bento4?style=social&color=white)](https://github.com/axiomatic-systems/Bento4/stargazers)  
   Fast C++ class library and CLI toolset for MP4 parsing, CMAF/HLS/DASH packaging, and multi-DRM encryption.
 
-- **[go-livepeer](https://github.com/livepeer/go-livepeer)** [![GitHub stars](https://img.shields.io/github/stars/livepeer/go-livepeer?style=social&color=white)](https://github.com/livepeer/go-livepeer/stargazers)  
+- **[go-livepeer](https://github.com/livepeer/go-livepeer)** [![GitHub_Stars](https://img.shields.io/github/stars/livepeer/go-livepeer?style=social&color=white)](https://github.com/livepeer/go-livepeer/stargazers)  
   Official Go implementation of the decentralized Livepeer video transcoding and orchestration protocol.
 
-- **[MistServer](https://github.com/DDVTECH/mistserver)** [![GitHub stars](https://img.shields.io/github/stars/DDVTECH/mistserver?style=social&color=white)](https://github.com/DDVTECH/mistserver/stargazers)  
+- **[MistServer](https://github.com/DDVTECH/mistserver)** [![GitHub_Stars](https://img.shields.io/github/stars/DDVTECH/mistserver?style=social&color=white)](https://github.com/DDVTECH/mistserver/stargazers)  
   Full-featured, next-generation streaming media toolkit automatically converting live and VOD inputs across HLS, DASH, WebRTC, SRT, and RTSP.
 
 **🧩 Frameworks for building custom systems**: Combine **MediaMTX** or **SRS**, **FFmpeg + Shaka Packager**, **MinIO / S3** for segment storage, and **Video.js / hls.js** for a complete, zero-lock-in cloud video platform.
